@@ -1,7 +1,5 @@
 *
 !.config
-!.config/ghostty
-!.config/ghostty/config.ghostty
 !.config/herdr-app
 !.config/herdr-app/keys.json
 !.config/herdr-app/settings.json
