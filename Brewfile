@@ -1,4 +1,3 @@
-brew "anomalyco/tap/opencode", trusted: true
 brew "autopep8"
 brew "bun"
 brew "gh"

@@ -7,7 +7,6 @@ fi
 
 plugins=(git)
 alias c="claude"
-alias o="opencode"
 alias pip="pip3"
 alias py="python"
 alias python="python3"
