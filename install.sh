@@ -410,6 +410,7 @@ print_manual_steps() {
   local filevault_status
 
   printf '\n완료했습니다. 남은 수동 설정:\n'
+  printf '%s\n' '- Herdr 앱을 한 번 열어 Herdr Core 설치'
   printf '%s\n' '- OpenCode 첫 사용 시: opencode auth login'
   printf '%s\n' '- Neovim Copilot: :Copilot setup'
   printf '%s\n' '- Chrome 로그인은 선택'

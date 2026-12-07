@@ -1,0 +1,34 @@
+{
+  "global": {
+    "cmd-,": "app.settings",
+    "cmd-.": "layout.toggle:sidebar",
+    "cmd-/": "app.help",
+    "cmd-alt-down": "pane.go:down",
+    "cmd-alt-left": "pane.go:left",
+    "cmd-alt-right": "pane.go:right",
+    "cmd-alt-up": "pane.go:up",
+    "cmd-d": "pane.split:right",
+    "cmd-down": "space.next",
+    "cmd-n": "space.new",
+    "cmd-q": "app.quit",
+    "cmd-shift-d": "pane.split:down",
+    "cmd-shift-left": { "args": { "by": -1 }, "command": "tab.move" },
+    "cmd-shift-right": { "args": { "by": 1 }, "command": "tab.move" },
+    "cmd-t": "tab.new",
+    "cmd-up": "space.prev",
+    "cmd-w": "pane.close"
+  },
+  "terminal": {
+    "alt-backspace": "send:\u0017",
+    "alt-left": "send:\u001bb",
+    "alt-right": "send:\u001bf",
+    "cmd-a": "terminal.select_all",
+    "cmd-backspace": "send:\u0015",
+    "cmd-c": "terminal.copy",
+    "cmd-f": "terminal.search",
+    "cmd-left": "tab.prev",
+    "cmd-right": "tab.next",
+    "cmd-v": "terminal.paste",
+    "ctrl-v": "terminal.paste_image"
+  }
+}

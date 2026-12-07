@@ -2,6 +2,11 @@
 !.config
 !.config/ghostty
 !.config/ghostty/config.ghostty
+!.config/herdr-app
+!.config/herdr-app/keys.json
+!.config/herdr-app/settings.json
+!.config/herdr-app/themes
+!.config/herdr-app/themes/gruvbox-dark.json
 !.config/nvim
 !.config/nvim/coc-settings.json
 !.config/nvim/init.vim
