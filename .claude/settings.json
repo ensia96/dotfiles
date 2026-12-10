@@ -1,13 +1,5 @@
 {
   "theme": "dark-ansi",
-  "modelSettings": {
-    "claude-opus-5-5": {
-      "effortLevel": "medium"
-    }
-  },
-  "env": {
-    "CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION": "true"
-  },
   "attribution": {
     "commit": "",
     "pr": "",
