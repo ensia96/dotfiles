@@ -6,7 +6,8 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 plugins=(git)
-alias c="claude"
+alias c="cn -r"
+alias cn="claude"
 alias pip="pip3"
 alias py="python"
 alias python="python3"
