@@ -16,6 +16,7 @@ alias v="nvim"
 # export HOMEBREW_PREFIX="/usr/local"  # for intel
 export HOMEBREW_PREFIX="/opt/homebrew" # for apple silicon
 export PATH="$HOMEBREW_PREFIX/bin:$PATH"
+export EDITOR="nvim"
 
 export ZSH="$HOME/.oh-my-zsh"
 source $ZSH/oh-my-zsh.sh
