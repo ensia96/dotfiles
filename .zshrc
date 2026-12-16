@@ -5,7 +5,6 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-plugins=(git)
 alias c="cn -r"
 alias cn="claude"
 alias pip="pip3"
@@ -13,19 +12,18 @@ alias py="python"
 alias python="python3"
 alias v="nvim"
 
+export EDITOR="nvim"
 # export HOMEBREW_PREFIX="/usr/local"  # for intel
 export HOMEBREW_PREFIX="/opt/homebrew" # for apple silicon
 export PATH="$HOMEBREW_PREFIX/bin:$PATH"
-export EDITOR="nvim"
-
 export ZSH="$HOME/.oh-my-zsh"
-source $ZSH/oh-my-zsh.sh
+plugins=(git)
 
+source $ZSH/oh-my-zsh.sh
 # See https://formulae.brew.sh/formula/zsh-autosuggestions
 source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 # See https://formulae.brew.sh/formula/zsh-syntax-highlighting
 source $HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source ~/powerlevel10k/powerlevel10k.zsh-theme
-
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
