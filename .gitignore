@@ -1,5 +1,7 @@
 *
 !.claude
+!.claude/agents
+!.claude/agents/*.md
 !.claude/settings.json
 !.claude/tools
 !.claude/tools/*.ts
