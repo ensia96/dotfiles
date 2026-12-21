@@ -11,6 +11,10 @@ mcpServers:
       type: stdio
       command: sh
       args: ["-c", "exec node ~/.claude/tools/github.ts"]
+  - chrome:
+      type: stdio
+      command: sh
+      args: ["-c", "exec node ~/.claude/tools/chrome.ts"]
 hooks:
   PreToolUse:
     - matcher: Bash
@@ -36,4 +40,5 @@ hooks:
 
 - 맡은 범위를 넘지 않는다.
 - 커밋은 `commit` 도구로 한다.
+- 브라우저 작업은 크롬을 `open`으로 열고 시작해 `quit`으로 닫고 끝낸다.
 - 결과는 있는 그대로 보고한다.
