@@ -1,6 +1,10 @@
 *
 !.claude
 !.claude/settings.json
+!.claude/tools
+!.claude/tools/*.ts
+!.claude/tools/package.json
+!.claude/tools/package-lock.json
 !.config
 !.config/herdr-app
 !.config/herdr-app/keys.json
