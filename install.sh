@@ -218,6 +218,10 @@ install_neovim_plugins() {
   nvim --headless '+PlugInstall --sync' +qa
   [[ -s "$COPILOT_PLUGIN" ]] || die "Copilot 플러그인 설치를 확인하지 못했습니다."
 }
+install_claude_tools() {
+  log "Claude Code 도구"
+  npm ci --prefix "$HOME/.claude/tools"
+}
 github_authenticated() { "$GH_BIN" auth status --active --hostname github.com >/dev/null 2>&1; }
 setup_git_identity() {
   local current_name current_email profile
@@ -436,6 +440,7 @@ main() {
   install_oh_my_zsh
   install_powerlevel10k
   install_neovim_plugins
+  install_claude_tools
   configure_macos
   setup_github
   setup_tailscale
