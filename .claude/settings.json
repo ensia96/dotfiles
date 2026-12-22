@@ -15,5 +15,6 @@
       "Bash(gh run rerun*)",
       "Bash(gh workflow run*)"
     ]
-  }
+  },
+  "agent": "orchestrator"
 }
