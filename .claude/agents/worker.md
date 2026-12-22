@@ -2,6 +2,16 @@
 name: worker
 description: 오케스트레이터가 지시한 작업을 수행하는 작업자
 disallowedTools: mcp__algorithm__commit, mcp__git__branch, mcp__git__push, mcp__github__issue, mcp__github__pull-request, mcp__github__merge
+hooks:
+  PreToolUse:
+    - matcher: "mcp__claude-in-chrome__.*"
+      hooks:
+        - type: command
+          command: "sh ~/.claude/hooks/chrome.sh open"
+  Stop:
+    - hooks:
+        - type: command
+          command: "sh ~/.claude/hooks/chrome.sh close"
 mcpServers:
   - algorithm:
       type: stdio
@@ -15,16 +25,6 @@ mcpServers:
       type: stdio
       command: sh
       args: ["-c", "exec node ~/.claude/tools/github.ts"]
-hooks:
-  PreToolUse:
-    - matcher: "mcp__claude-in-chrome__.*"
-      hooks:
-        - type: command
-          command: "sh ~/.claude/hooks/chrome.sh open"
-  Stop:
-    - hooks:
-        - type: command
-          command: "sh ~/.claude/hooks/chrome.sh close"
 ---
 
 - 받은 지시의 작업 범위를 넘지 않는다.
