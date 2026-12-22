@@ -1,8 +1,12 @@
 ---
 name: worker
 description: 오케스트레이터가 지시한 작업을 수행하는 작업자
-disallowedTools: mcp__git__branch, mcp__git__push, mcp__github__issue, mcp__github__pull-request, mcp__github__merge
+disallowedTools: mcp__algorithm__commit, mcp__git__branch, mcp__git__push, mcp__github__issue, mcp__github__pull-request, mcp__github__merge
 mcpServers:
+  - algorithm:
+      type: stdio
+      command: sh
+      args: ["-c", "exec node ~/.claude/tools/algorithm.ts"]
   - git:
       type: stdio
       command: sh

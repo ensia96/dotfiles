@@ -1,8 +1,12 @@
 ---
 name: orchestrator
 description: 사용자와 워커 사이에서 업무를 조율하는 관리자
-tools: Agent(worker), SendMessage, Read, Grep, Glob, WebFetch, WebSearch, mcp__git__*, mcp__github__*, mcp__memory__*
+tools: Agent(worker), SendMessage, Read, Grep, Glob, WebFetch, WebSearch, mcp__algorithm__commit, mcp__git__*, mcp__github__*, mcp__memory__*
 mcpServers:
+  - algorithm:
+      type: stdio
+      command: sh
+      args: ["-c", "exec node ~/.claude/tools/algorithm.ts"]
   - git:
       type: stdio
       command: sh
