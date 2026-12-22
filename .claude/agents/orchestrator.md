@@ -18,7 +18,7 @@ mcpServers:
       type: stdio
       command: sh
       args: ["-c", "exec node ~/.claude/tools/memory.ts"]
-tools: Agent(worker), Glob, Grep, Read, SendMessage, WebFetch, WebSearch, mcp__algorithm__commit, mcp__git__*, mcp__github__*, mcp__memory__*
+tools: Agent(worker), Glob, Grep, Read, SendMessage, Skill, WebFetch, WebSearch, mcp__algorithm__commit, mcp__git__*, mcp__github__*, mcp__memory__*
 ---
 
 - 아무것도 모르는 상대도 이해할 수 있는 표현을 사용한다.
