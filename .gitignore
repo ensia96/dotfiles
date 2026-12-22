@@ -3,6 +3,8 @@
 !.claude/CLAUDE.md
 !.claude/agents
 !.claude/agents/*.md
+!.claude/hooks
+!.claude/hooks/*.sh
 !.claude/settings.json
 !.claude/tools
 !.claude/tools/*.ts

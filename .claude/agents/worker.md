@@ -11,10 +11,16 @@ mcpServers:
       type: stdio
       command: sh
       args: ["-c", "exec node ~/.claude/tools/github.ts"]
-  - chrome:
-      type: stdio
-      command: sh
-      args: ["-c", "exec node ~/.claude/tools/chrome.ts"]
+hooks:
+  PreToolUse:
+    - matcher: "mcp__claude-in-chrome__.*"
+      hooks:
+        - type: command
+          command: "sh ~/.claude/hooks/chrome.sh open"
+  Stop:
+    - hooks:
+        - type: command
+          command: "sh ~/.claude/hooks/chrome.sh close"
 ---
 
 - 받은 지시의 작업 범위를 넘지 않는다.
