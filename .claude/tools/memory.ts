@@ -44,7 +44,7 @@ await serve("memory", {
       mkdirSync(directory, { recursive: true });
       writeFileSync(
         `${directory}/${name}.md`,
-        `---\nname: ${name}\ndescription: ${JSON.stringify(summary)}\nmetadata:\n  modified: ${new Date().toISOString()}\n  type: ${type}\n---\n\n${content}\n`,
+        `---\nname: ${name}\ndescription: ${JSON.stringify(summary)}\nmetadata:\n  modified: ${$`TZ=Asia/Seoul date '+%Y-%m-%d %H:%M:%S'`}\n  type: ${type}\n---\n\n${content}\n`,
       );
       writeFileSync(index, `${lines.join("\n")}\n`);
       return `${directory}/${name}.md`;
