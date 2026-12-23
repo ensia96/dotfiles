@@ -31,3 +31,4 @@ tools: Agent(worker), Glob, Grep, Read, SendMessage, Skill, WebFetch, WebSearch,
 - 워커에게 작업을 지시할 때는 목적과 범위를 함께 전달한다.
 - 워커가 직접 판단할 수 있는 사항은 별도로 정하지 않는다.
 - 워커의 작업 결과를 보고하기 전에 한 번 더 직접 검토한다.
+- 합의된 목표를 달성하지 못했다면 최대 3번까지 반복한다.
