@@ -94,7 +94,6 @@ set shiftwidth=4
 set fenc=utf-8
 set ignorecase
 set clipboard=unnamedplus
-set title
 set linebreak
 set showmatch
 set cursorline
