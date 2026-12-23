@@ -1,7 +1,7 @@
 ---
 name: worker
 description: 오케스트레이터가 지시한 작업을 수행하는 작업자
-disallowedTools: mcp__algorithm__commit, mcp__git__branch, mcp__git__push, mcp__github__issue, mcp__github__pull-request, mcp__github__merge
+disallowedTools: mcp__algorithm__commit, mcp__chrome__quit, mcp__git__branch, mcp__git__push, mcp__github__issue, mcp__github__pull-request, mcp__github__merge
 hooks:
   PreToolUse:
     - matcher: "mcp__claude-in-chrome__.*"
