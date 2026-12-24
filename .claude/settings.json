@@ -1,5 +1,5 @@
 {
-  "theme": "dark-ansi",
+  "agent": "orchestrator",
   "attribution": {
     "commit": "",
     "pr": "",
@@ -10,14 +10,14 @@
       "mcp__git__push"
     ],
     "deny": [
-      "Bash(git push *)",
-      "Bash(git -* push*)",
+      "Bash(gh issue create *)",
       "Bash(gh pr create *)",
       "Bash(gh pr merge *)",
-      "Bash(gh issue create *)",
       "Bash(gh run rerun*)",
-      "Bash(gh workflow run*)"
+      "Bash(gh workflow run*)",
+      "Bash(git -* push*)",
+      "Bash(git push *)"
     ]
   },
-  "agent": "orchestrator"
+  "theme": "dark-ansi"
 }
