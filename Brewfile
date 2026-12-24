@@ -1,5 +1,4 @@
 brew "autopep8"
-brew "bun"
 brew "gh"
 brew "htop"
 brew "neovim"
